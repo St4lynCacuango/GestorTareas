@@ -5,3 +5,4 @@ Console.WriteLine("1. Agregar tarea");
 Console.WriteLine("2. Listar tareas");
 Console.WriteLine("3. Salir");
 Console.Write("Elige una opcion: ");
+var opcion = Console.ReadLine();
