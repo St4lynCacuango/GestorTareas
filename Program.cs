@@ -6,3 +6,4 @@ Console.WriteLine("2. Listar tareas");
 Console.WriteLine("3. Salir");
 Console.Write("Elige una opcion: ");
 var opcion = Console.ReadLine();
+int.TryParse(opcion, out int eleccion); switch (eleccion) { case 1: Console.WriteLine("Has elegido Agregar tarea"); break; case 2: Console.WriteLine("Has elegido Listar tareas"); break; case 3: Console.WriteLine("Saliendo..."); break; default: Console.WriteLine("Opcion no valida"); break; }
