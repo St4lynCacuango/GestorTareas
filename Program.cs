@@ -12,3 +12,4 @@ var tareas = new List<string>();
 tareas.Add("Nueva tarea desde menu"); Console.WriteLine("Tarea agregada");
 foreach (var tarea in tareas) { Console.WriteLine("- " + tarea); }
 if (tareas.Count == 0) { Console.WriteLine("No hay tareas registradas."); }
+Console.WriteLine("Total de tareas: " + tareas.Count);
