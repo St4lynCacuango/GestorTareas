@@ -16,3 +16,4 @@ Console.WriteLine("Total de tareas: " + tareas.Count);
 var prioridades = new Dictionary<string, int>(); var completadas = new HashSet<string>();
 Console.Write("Numero de tarea a marcar como hecha: "); var idxStr = Console.ReadLine(); if (int.TryParse(idxStr, out int idx) && idx >= 1 && idx <= tareas.Count) { completadas.Add(tareas[idx - 1]); Console.WriteLine("Tarea marcada como hecha."); }
 Console.Write("Numero de tarea a eliminar: "); var delStr = Console.ReadLine(); if (int.TryParse(delStr, out int delIdx) && delIdx >= 1 && delIdx <= tareas.Count) { var eliminada = tareas[delIdx - 1]; tareas.RemoveAt(delIdx - 1); completadas.Remove(eliminada); Console.WriteLine("Tarea eliminada."); }
+Console.WriteLine("Saliendo del gestor de tareas...");
