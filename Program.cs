@@ -14,3 +14,4 @@ foreach (var tarea in tareas) { Console.WriteLine("- " + tarea); }
 if (tareas.Count == 0) { Console.WriteLine("No hay tareas registradas."); }
 Console.WriteLine("Total de tareas: " + tareas.Count);
 var prioridades = new Dictionary<string, int>(); var completadas = new HashSet<string>();
+Console.Write("Numero de tarea a marcar como hecha: "); var idxStr = Console.ReadLine(); if (int.TryParse(idxStr, out int idx) && idx >= 1 && idx <= tareas.Count) { completadas.Add(tareas[idx - 1]); Console.WriteLine("Tarea marcada como hecha."); }
